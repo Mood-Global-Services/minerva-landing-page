@@ -11,6 +11,13 @@
  * Prefer SVG; for PNG supply at least 3× the largest rendered size (retina).
  */
 export const LOGOS = {
+  fileni: {
+    name: 'Fileni',
+    // Vector, from the partner's RGB PDF (Fileni Logo RGB positivo.pdf), cropped to the artwork.
+    src: '/logos/fileni-logo.svg',
+    width: 123,
+    height: 47,
+  },
   mpm: {
     name: 'MPM',
     src: '/logos/mpm-logo.png',
