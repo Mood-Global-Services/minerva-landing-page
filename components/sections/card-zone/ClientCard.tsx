@@ -18,7 +18,7 @@ export function ClientCard() {
 
   return (
     <article ref={cardRef} data-card="client" className="rounded-xl bg-surface p-6 lg:p-7">
-      <div className="flex items-center justify-between text-sm sm:text-xs text-fg-subtle mb-5">
+      <div className="flex items-center justify-between text-sm sm:text-xs text-fg-subtle mb-5 sm:mb-4">
         <span className="inline-flex items-center gap-1.5">
           <span className="h-1.5 w-1.5 rounded-full bg-success" />
           {t.badge}
@@ -31,10 +31,10 @@ export function ClientCard() {
         </span>
       </div>
 
-      <div className="space-y-3 sm:mb-6">
+      <div className="space-y-2.5 sm:mb-5">
         {match.companies.map((c) => (
           <div key={c.name} className="flex items-center gap-3">
-            <CompanyLogo id={c.logo} decorative className="h-12 w-[96px]" sizes="96px" />
+            <CompanyLogo id={c.logo} decorative className="h-12 w-[96px] sm:h-10 sm:w-[84px]" sizes="96px" />
             <div className="min-w-0">
               <div className="text-base sm:text-sm font-semibold truncate">{c.name}</div>
               <div className="text-[13px] sm:text-xs text-fg-subtle">{c.meta}</div>
@@ -44,7 +44,7 @@ export function ClientCard() {
       </div>
 
       {/* desktop-only: big compatibility score */}
-      <div className="pt-5 mb-5 border-t border-border hidden sm:flex items-center justify-between">
+      <div className="pt-4 mb-4 border-t border-border hidden sm:flex items-center justify-between">
         <div className="text-[0.8125rem] leading-tight">
           {t.scoreLabel[0]}
           <br />
@@ -57,7 +57,7 @@ export function ClientCard() {
       </div>
 
       {/* desktop-only: dimension bars */}
-      <div className="space-y-2.5 mb-5 hidden sm:block">
+      <div className="space-y-2 mb-5 hidden sm:block">
         {match.dimensions.map((d) => (
           <div key={d.label} className="flex items-center gap-3">
             <span className="text-[0.8125rem] flex-1 truncate">{d.label}</span>

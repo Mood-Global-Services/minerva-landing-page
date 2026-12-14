@@ -47,6 +47,7 @@ export const en: Dictionary = {
         score: 87,
         verifiedOn: '21 May 2026',
         companies: [
+          { logo: 'fileni', name: 'Fileni', meta: 'Food · Poultry' },
           { logo: 'mpm', name: 'MPM', meta: 'Environmental services · Road safety' },
           { logo: 'cosmopolitan', name: 'Cosmopolitan Business Hotel', meta: 'Hospitality · Business hotel' },
           { logo: 'deltaMotors', name: 'Delta Motors', meta: 'Automotive · Mercedes-Benz' },
@@ -125,6 +126,7 @@ export const en: Dictionary = {
     progressLabel: 'Section progress',
     stepLabel: 'Step {n} of {total}',
     stackCompanies: [
+      { title: 'Fileni', subtitle: 'Food · Poultry', logo: 'fileni' },
       { title: 'MPM', subtitle: 'Environmental services · Road safety', logo: 'mpm' },
       { title: 'Cosmopolitan', subtitle: 'Hospitality · Business hotel', logo: 'cosmopolitan' },
       { title: 'Delta Motors', subtitle: 'Automotive · Mercedes-Benz', logo: 'deltaMotors' },

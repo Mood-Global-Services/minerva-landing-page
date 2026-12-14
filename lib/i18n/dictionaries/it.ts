@@ -47,6 +47,7 @@ export const it: Dictionary = {
         score: 87,
         verifiedOn: '21 mag 2026',
         companies: [
+          { logo: 'fileni', name: 'Fileni', meta: 'Alimentare · Carni avicole' },
           { logo: 'mpm', name: 'MPM', meta: 'Servizi ambientali · Sicurezza stradale' },
           { logo: 'cosmopolitan', name: 'Cosmopolitan Business Hotel', meta: 'Ospitalità · Business hotel' },
           { logo: 'deltaMotors', name: 'Delta Motors', meta: 'Automotive · Mercedes-Benz' },
@@ -125,6 +126,7 @@ export const it: Dictionary = {
     progressLabel: 'Avanzamento della sezione',
     stepLabel: 'Passaggio {n} di {total}',
     stackCompanies: [
+      { title: 'Fileni', subtitle: 'Alimentare · Carni avicole', logo: 'fileni' },
       { title: 'MPM', subtitle: 'Servizi ambientali · Sicurezza stradale', logo: 'mpm' },
       { title: 'Cosmopolitan', subtitle: 'Ospitalità · Business hotel', logo: 'cosmopolitan' },
       { title: 'Delta Motors', subtitle: 'Automotive · Mercedes-Benz', logo: 'deltaMotors' },
