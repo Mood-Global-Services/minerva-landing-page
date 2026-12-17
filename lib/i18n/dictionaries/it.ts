@@ -47,9 +47,9 @@ export const it: Dictionary = {
         score: 87,
         verifiedOn: '21 mag 2026',
         companies: [
+          { logo: 'ferrarelle', name: 'Ferrarelle', meta: 'Bevande · Acque minerali' },
+          { logo: 'volvo', name: 'Volvo Car Italia', meta: 'Automotive · Volvo Cars' },
           { logo: 'fileni', name: 'Fileni', meta: 'Alimentare · Carni avicole' },
-          { logo: 'mpm', name: 'MPM', meta: 'Servizi ambientali · Sicurezza stradale' },
-          { logo: 'cosmopolitan', name: 'Cosmopolitan Business Hotel', meta: 'Ospitalità · Business hotel' },
           { logo: 'deltaMotors', name: 'Delta Motors', meta: 'Automotive · Mercedes-Benz' },
         ],
         dimensions: [
@@ -126,6 +126,8 @@ export const it: Dictionary = {
     progressLabel: 'Avanzamento della sezione',
     stepLabel: 'Passaggio {n} di {total}',
     stackCompanies: [
+      { title: 'Ferrarelle', subtitle: 'Bevande · Acque minerali', logo: 'ferrarelle' },
+      { title: 'Volvo Car Italia', subtitle: 'Automotive · Volvo Cars', logo: 'volvo' },
       { title: 'Fileni', subtitle: 'Alimentare · Carni avicole', logo: 'fileni' },
       { title: 'MPM', subtitle: 'Servizi ambientali · Sicurezza stradale', logo: 'mpm' },
       { title: 'Cosmopolitan', subtitle: 'Ospitalità · Business hotel', logo: 'cosmopolitan' },
