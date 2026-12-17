@@ -11,6 +11,20 @@
  * Prefer SVG; for PNG supply at least 3× the largest rendered size (retina).
  */
 export const LOGOS = {
+  ferrarelle: {
+    name: 'Ferrarelle',
+    // PNG from the partner (Logo Ferrarelle Società Benefit.png), cropped to the artwork.
+    src: '/logos/ferrarelle-logo.png',
+    width: 900,
+    height: 217,
+  },
+  volvo: {
+    name: 'Volvo Car Italia',
+    // Vector, Volvo Spread Word Mark 2025 (black) from the partner's Illustrator file.
+    src: '/logos/volvo-logo.svg',
+    width: 524,
+    height: 46,
+  },
   fileni: {
     name: 'Fileni',
     // Vector, from the partner's RGB PDF (Fileni Logo RGB positivo.pdf), cropped to the artwork.
